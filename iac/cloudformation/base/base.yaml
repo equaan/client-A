@@ -1,0 +1,19 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Base CloudFormation stack for client-A
+
+Parameters:
+  ClientName:
+    Type: String
+    Default: "client-A"
+    Description: Name of the client
+
+  AWSRegion:
+    Type: String
+    Default: "us-east-1"
+    Description: AWS Region for deployment
+
+Tags:
+  - Key: client
+    Value: !Ref ClientName
+  - Key: managed-by
+    Value: backstage
